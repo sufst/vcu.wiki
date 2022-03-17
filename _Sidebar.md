@@ -5,7 +5,7 @@
 **Embedded**
 ---
 - [MCU Pin-Out](https://github.com/sufst/vcu/wiki/MCU-Pin-Out)
-- [Configuration](https://github.com/sufst/vcu/wiki/Configuration-Header)
+- [Configuration Header](https://github.com/sufst/vcu/wiki/Configuration-Header)
 - [RTOS Application](https://github.com/sufst/vcu/wiki/RTOS-Application)
 - [CAN and Inverter](https://github.com/sufst/vcu/wiki/CAN-and-Inverter)
 - [Initialisation and Ready-to-Drive](https://github.com/sufst/vcu/wiki/Initialisation-and-Ready-to-Drive)
