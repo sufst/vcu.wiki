@@ -4,13 +4,13 @@
 - [MCU Pin-Out](https://github.com/sufst/vcu/wiki/MCU-Pin-Out)
 - [Configuration Header](https://github.com/sufst/vcu/wiki/Configuration-Header)
 
-**Embedded**
+**Embedded Software**
 ---
+- [Initialisation and Ready-to-Drive](https://github.com/sufst/vcu/wiki/Initialisation-and-Ready-to-Drive)
 - [RTOS Application](https://github.com/sufst/vcu/wiki/RTOS-Application)
 - [Sensors](https://github.com/sufst/vcu/wiki/Sensors)
 - [Control](https://github.com/sufst/vcu/wiki/Control)
 - [CAN and Inverter](https://github.com/sufst/vcu/wiki/CAN-and-Inverter)
-- [Initialisation and Ready-to-Drive](https://github.com/sufst/vcu/wiki/Initialisation-and-Ready-to-Drive)
 - [Testbenches](https://github.com/sufst/vcu/wiki/Testbenches)
 
 **Guides**
