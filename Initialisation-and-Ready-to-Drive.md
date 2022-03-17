@@ -1,6 +1,12 @@
-
 ## Initialisation
+The hardware initialisation process is mostly handled by the code generated automatically by STM32CubeIDE from the project configuration file.
 
+Initialisation of the RTOS threads happens in [`App_ThreadX_Init()`](https://github.com/sufst/vcu/blob/main/embedded/Core/Src/app_threadx.c) which is called during the ThreadX kernel initialisation (`tx_kernel_enter()`). The initialisation process is as follows:
+- Allocate memory for the stack of each thread from the application memory pool using [`tx_byte_allocate()`](https://docs.microsoft.com/en-us/azure/rtos/threadx/chapter4#tx_byte_allocate).
+- Create each thread using [`tx_thread_create()`](https://docs.microsoft.com/en-us/azure/rtos/threadx/chapter4#tx_thread_create).
+- Initialise the message passing system (?).
+- Complete the ready-to-drive procedure.
+- Exit initialisation and begin running the ThreadX scheduler.
 
 
 ## Ready-to-Drive
