@@ -1,1 +1,7 @@
-RTOS application structure.
+## Thread Structure and Interaction
+
+## Sensor Thread
+
+## Control Thread
+
+## CAN Thread
