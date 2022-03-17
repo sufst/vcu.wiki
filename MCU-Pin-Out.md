@@ -1,4 +1,4 @@
-# STM32H7 Nucleo 144 Pin Diagram 
+## VCU Pin Diagram
 
 ```
                                                                   CN7
@@ -32,3 +32,23 @@
                 |29|30|                                         |33|34|
                   CN9                                            CN10
 ```
+
+## Description of Pin Functions
+
+| Signal Name       | Direction | Function                                                       |
+|-------------------|-----------|----------------------------------------------------------------|
+| `READY_TO_DRIVE`  | Input     | On rising edge VCU enters ready-to-drive state                 |
+| `FAULT`           | Output    | Driven low in critical fault condition                         |
+| `BUZZER`          | Output    | Driven high for 2 seconds before entering ready-to-drive state |
+| `ADC1_INP15`      | Input     | First analogue throttle input                                  |
+| `ADC2_INP5`       | Input     | Second analogue throttle input                                 |
+
+
+## Built-In LEDs
+
+| Signal Name      | On                         | Off              | Flashing       |
+|------------------|----------------------------|------------------|----------------|
+| `RED_LED`        | Waiting for ready-to-drive | Normal operation | Critical fault |
+| `YELLOW_LED`     |                            |                  |                |
+| `GREEN_LED`      |                            |                  |                |
+
