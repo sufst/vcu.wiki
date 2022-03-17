@@ -10,7 +10,7 @@ The [configuration header](https://github.com/sufst/vcu/blob/main/embedded/SUFST
 | `RUN_FAULT_STATE_TESTBENCH`   | Testbenches    | {0,1}     | Pressing 'USER' button causes system to enter fault state.                |
 | `THROTTLE_TESTBENCH_LAPS`     | Testbenches    | {1,2,...} | Number of laps for the throttle input testbench.                          |
 
-For parameters which are either 0 or 1, a value of 0 disables the described functionality and 1 enables it.
+For parameters which are either 0 or 1, a value of 0 disables the described functionality and 1 enables it. See [the page on testbenches](https://github.com/sufst/vcu/wiki/Testbenches) for more details on the behaviour of the system when testbenches are enabled.
 
 ## Other Parameters
 A few other global parameters are included in this file, but it is not recommended to modify them unless you know what you are doing. These include:
