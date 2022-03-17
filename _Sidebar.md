@@ -13,5 +13,5 @@
 
 **Guides**
 ---
-- [STM32 Toolchain Setup](https://github.com/sufst/vcu/wiki/STM32-Toolchain-Setup)
+- [STM32 Toolchain Setup](https://github.com/sufst/vcu/wiki/STM32-Toolchain)
 - [Embedded C Coding Guidelines](https://github.com/sufst/vcu/wiki/Embedded-C-Coding-Guidelines)
