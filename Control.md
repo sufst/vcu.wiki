@@ -11,3 +11,5 @@ To add a new profile:
 4. Add a new ID number definition for the profile to [`driver_profiles.h`](https://github.com/sufst/vcu/blob/main/embedded/SUFST/Inc/driver_profiles.h) and increment `NUM_DRIVER_PROFILES`.
 5. Create a `static const driver_profile_t` instance in [`driver_profiles.c`](https://github.com/sufst/vcu/blob/main/embedded/SUFST/Src/driver_profiles.c) to represent the profile and initialise it with `{ID_NUMBER, "Name", look_up_table}`.
 6. Add a pointer to the new `driver_profile_t` to the `driver_profiles` array in [`driver_profiles.c`](https://github.com/sufst/vcu/blob/main/embedded/SUFST/Src/driver_profiles.c), making sure that the array index at which it is stored corresponds to the ID number of the profile.
+
+Note: at the moment there is no mechanism to change the driver profile at runtime.
