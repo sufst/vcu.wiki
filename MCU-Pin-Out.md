@@ -1,0 +1,1 @@
+MCU pin out
