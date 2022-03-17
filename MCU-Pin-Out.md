@@ -42,8 +42,8 @@
 | `BUZZER`          | Output    | Driven high for 2 seconds before entering ready-to-drive state |
 | `ADC1_INP15`      | Input     | First analogue throttle input                                  |
 | `ADC2_INP5`       | Input     | Second analogue throttle input                                 |
-| `CAN_RX`          | Input     | CAN rx                                                         |
-| `CAN_TX`          | Output    | CAN tx                                                         |
+| `CAN_RX`          | Input     | CAN receive                                                    |
+| `CAN_TX`          | Output    | CAN transmit                                                   |
 
 ## Built-In LEDs
 
