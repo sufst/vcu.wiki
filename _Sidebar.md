@@ -4,8 +4,6 @@
 
 **Embedded**
 ---
-- [MCU Pin-Out](https://github.com/sufst/vcu/wiki/MCU-Pin-Out)
-- [Configuration Header](https://github.com/sufst/vcu/wiki/Configuration-Header)
 - [RTOS Application](https://github.com/sufst/vcu/wiki/RTOS-Application)
 - [Sensors](https://github.com/sufst/vcu/wiki/Sensors)
 - [Control](https://github.com/sufst/vcu/wiki/Control)
