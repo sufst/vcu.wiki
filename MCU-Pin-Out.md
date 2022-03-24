@@ -45,6 +45,10 @@
 | `CAN_RX`          | Input     | CAN receive                                                    |
 | `CAN_TX`          | Output    | CAN transmit                                                   |
 
+Changes likely to happen soon:
+- `FAULT_IN` and `FAULT_OUT` as two signals instead of just the `FAULT` output (this will probably move the `BUZZER` output down one).
+
+
 ## Built-In LEDs
 
 | Signal Name      | On                         | Off              | Flashing       |
