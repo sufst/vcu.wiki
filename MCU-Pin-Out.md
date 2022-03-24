@@ -33,6 +33,10 @@
                   CN9                                            CN10
 ```
 
+Changes likely to happen soon:
+- `FAULT_IN` and `FAULT_OUT` as two signals instead of just the `FAULT` output (this will probably move the `BUZZER` output down one).
+
+
 ## Description of Pin Functions
 
 | Signal Name       | Direction | Function                                                       |
@@ -44,9 +48,6 @@
 | `ADC2_INP5`       | Input     | Second analogue throttle input                                 |
 | `CAN_RX`          | Input     | CAN receive                                                    |
 | `CAN_TX`          | Output    | CAN transmit                                                   |
-
-Changes likely to happen soon:
-- `FAULT_IN` and `FAULT_OUT` as two signals instead of just the `FAULT` output (this will probably move the `BUZZER` output down one).
 
 
 ## Built-In LEDs
