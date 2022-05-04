@@ -10,3 +10,7 @@
 |-----------------|--------------|
 | debug (stutil)  | `st-util`    |
 | debug (openocd) | `openocd`    |
+
+# Code Generation
+- Use STM32CubeMX for code generation and peripheral configuration
+- Run `code_gen.py` (generate code task) after changing peripheral configuration
