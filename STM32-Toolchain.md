@@ -21,5 +21,6 @@ Download the installer for the STM32CubeMX MCU configuration editor, available [
 ```
 sudo xattr -cr ~/Downloads/en.stm32cubemx-mac_v<version>/SetupSTM32CubeMX-<version>.app/
 ```
+⚠️ If you launch this app the normal way by opening `STM32CubeMX.app`, code generation will not work.
 
 ## Linux (?)
