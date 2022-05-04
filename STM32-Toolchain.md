@@ -7,7 +7,7 @@ Install [Homebrew](https://brew.sh/):
 ```sh
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
-Install `stlink` (ST command line tools) and `open-ocd` (open on-chip debugger) Homebrew:
+Install `stlink` (ST command line tools) and (optionally) `open-ocd` (open on-chip debugger) via Homebrew:
 ```sh
 brew update
 brew install stlink
