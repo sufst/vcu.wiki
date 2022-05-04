@@ -17,10 +17,17 @@ Install the `arm-none-eabi` toolchain (embedded ARM compiler + tools), available
 export PATH="/Applications/ARM/bin:$PATH"
 ```
 
-Download the installer for the STM32CubeMX MCU configuration editor, available [here](https://www.st.com/en/development-tools/stm32cubemx.html). Run the installer, which will probably immediately crash. To fix this run the following command to clear all file attributes `-c` for every file in the app recursively `-r` (replacing `<version>` with the latest version of the app):
+Download the installer for the STM32CubeMX MCU configuration editor, available [here](https://www.st.com/en/development-tools/stm32cubemx.html). Run the installer, which will probably immediately crash. To fix this run the following command to clear all file attributes `-c` for every file in the app package recursively `-r` (replacing `<version>` with the latest version of the app):
 ```
 sudo xattr -cr ~/Downloads/en.stm32cubemx-mac_v<version>/SetupSTM32CubeMX-<version>.app/
 ```
-⚠️ If you launch this app the normal way by opening `STM32CubeMX.app`, code generation will not work.
+⚠️ If you launch this app the normal way by opening `STM32CubeMX.app`, code generation will not work. Instead, launch the executable directly from the command line:
+```sh
+/Applications/STMicroelectronics/STM32CubeMX.app/Contents/MacOs/STM32CubeMX
+```
+To save time, add it as an alias or to your path:
+```sh
+alias cubemx="/Applications/STMicroelectronics/STM32CubeMX.app/Contents/MacOs/STM32CubeMX"
+```
 
 ## Linux (?)
