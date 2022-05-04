@@ -7,13 +7,19 @@ Install [Homebrew](https://brew.sh/):
 ```sh
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
-Install `open-ocd` via Homebrew:
+Install `open-ocd` (open on-chip debugger) via Homebrew:
 ```sh
 brew update
 brew install open-ocd
 ```
-Install the `arm-none-eabi` toolchain, available [here](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads).
+Install the `arm-none-eabi` toolchain (embedded ARM compiler + tools), available [here](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads). By default it installs to `/Applications/ARM/bin`, add this to your path in `~/.zshrc` or `~/.bashrc`:
+```sh
+export PATH="/Applications/ARM/bin:$PATH"
+```
 
-Install STM32CubeMX configuration editor, available [here](https://www.st.com/en/development-tools/stm32cubemx.html).
+Download the installer for the STM32CubeMX MCU configuration editor, available [here](https://www.st.com/en/development-tools/stm32cubemx.html). Run the installer, which will probably immediately crash. To fix this run the following command to clear all file attributes `-c` for every file in the app recursively `-r` (replacing `<version>` with the latest version of the app):
+```
+sudo xattr -cr ~/Downloads/en.stm32cubemx-mac_v<version>/SetupSTM32CubeMX-<version>.app/
+```
 
 ## Linux (?)
