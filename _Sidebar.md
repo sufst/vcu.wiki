@@ -16,5 +16,5 @@
 **Guides**
 ---
 - [STM32 Toolchain Setup](https://github.com/sufst/vcu/wiki/STM32-Toolchain)
-- [VSCode Usage](https://github.com/sufst/vcu/wiki/VSCode")
+- [VSCode Usage](https://github.com/sufst/vcu/wiki/VSCode-Usage")
 - [Embedded C Coding Guidelines](https://github.com/sufst/vcu/wiki/Embedded-C-Coding-Guidelines)
