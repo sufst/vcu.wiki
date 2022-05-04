@@ -7,9 +7,10 @@ Install [Homebrew](https://brew.sh/):
 ```sh
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
-Install `open-ocd` (open on-chip debugger) via Homebrew:
+Install `stlink` (ST command line tools) and `open-ocd` (open on-chip debugger) Homebrew:
 ```sh
 brew update
+brew install stlink
 brew install open-ocd
 ```
 Install the `arm-none-eabi` toolchain (embedded ARM compiler + tools), available [here](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads). By default it installs to `/Applications/ARM/bin`, add this to your path in `~/.zshrc` or `~/.bashrc`:
