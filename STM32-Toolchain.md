@@ -3,7 +3,7 @@ STM32CubeIDE is available on most platforms [here](https://www.st.com/en/develop
 
 # VS Code
 ## macOS
-Install [Homebrew](https://brew.sh/):
+Install [Homebrew](https://brew.sh/) (if not already installed):
 ```sh
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
