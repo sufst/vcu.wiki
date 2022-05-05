@@ -31,17 +31,17 @@ To save time, add it as an alias or to your path:
 alias cubemx="/Applications/STMicroelectronics/STM32CubeMX.app/Contents/MacOs/STM32CubeMX"
 ```
 
-## Linux (?)
+## Linux
+Install with your package manager:
+- `make`
+- `arm-none-eabi-gcc`
+- `arm-none-eabi-binutils`
 
+Install also:
+- STM32CubeMX, available [here](https://www.st.com/en/development-tools/stm32cubemx.html).
+- `stlink` (from the `.rpm` or `.deb`), available [here](https://github.com/stlink-org/stlink/releases)
 
-## Windows
-Download the installer for the STM32CubeMX MCU configuration editor, available [here](https://www.st.com/en/development-tools/stm32cubemx.html). Run the installer.
+Optional:
+- `openocd`
 
-Install the `arm-none-eabi` toolchain (embedded ARM compiler + tools), available [here](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads).
-
-Install `stlink` (ST command line tools), available [here](https://github.com/stlink-org/stlink/releases/tag/v1.7.0).
-
-Make sure `arm-none-eabi` and `stlink` tools are on your path.
-Make sure `STM32CubeMX.exe` is on your path.
-Make sure VS Code is able to open a Git Bash terminal (not powershell).
 
