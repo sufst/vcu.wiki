@@ -1,5 +1,5 @@
 # STM32CubeIDE
-STM32CubeIDE is available on most platforms [here](https://www.st.com/en/development-tools/stm32cubeide.html).
+STM32CubeIDE is available on most platforms [here](https://www.st.com/en/development-tools/stm32cubeide.html). (VS Code is preferable!).
 
 # VS Code
 ## macOS
