@@ -32,3 +32,12 @@ alias cubemx="/Applications/STMicroelectronics/STM32CubeMX.app/Contents/MacOs/ST
 ```
 
 ## Linux (?)
+
+
+## Windows
+Download the installer for the STM32CubeMX MCU configuration editor, available [here](https://www.st.com/en/development-tools/stm32cubemx.html). Run the installer.
+
+Install the `arm-none-eabi` toolchain (embedded ARM compiler + tools), available [here](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads).
+
+Install `stlink` (ST command line tools), available [here](https://github.com/stlink-org/stlink/releases/tag/v1.7.0).
+
