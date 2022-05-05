@@ -43,4 +43,5 @@ Install `stlink` (ST command line tools), available [here](https://github.com/st
 
 Make sure `arm-none-eabi` and `stlink` tools are on your path.
 Make sure `STM32CubeMX.exe` is on your path.
+Make sure VS Code is able to open a Git Bash terminal (not powershell).
 
