@@ -56,3 +56,6 @@
 | `RED_LED`        | Waiting for ready-to-drive | Normal operation | Critical fault |
 | `YELLOW_LED`     |                            |                  |                |
 | `GREEN_LED`      |                            |                  |                |
+
+Special cases:
+- Red and yellow LEDs together indicates HAL `Error_Handler()` was called (probably a HAL initialisation error).
