@@ -25,7 +25,7 @@
         RTD_OUT |15|16|                                         |19|20|
          BUZZER |17|18|                                         |21|22| GND
        FAULT_IN |19|20|                                         |23|24|
-      FAULT_OUT |21|22|                                         |25|26|
+                |21|22|                                         |25|26|
             GND |23|24|                                     GND |27|28|
          CAN_RX |25|26|                                         |29|30|
          CAN_TX |27|28|                                         |31|32| 
@@ -42,7 +42,6 @@
 | `RTD_IN`          | Input     | High   | On rising edge VCU enters ready-to-drive state                 |
 | `RTD_OUT`         | Output    | Low    | Driven low in ready-to-drive state, high otherwise             |
 | `FAULT_IN`        | Input     | High   | On rising edge, VCU enters fault/shutdown state.               |
-| `FAULT_OUT`       | Output    | High   | Driven low in critical fault condition                         |
 | `BUZZER`          | Output    | High   | Driven high for ? seconds before entering ready-to-drive state |
 | `ADC1_INP15`      | Input     |        | First analogue throttle input                                  |
 | `ADC2_INP5`       | Input     |        | Second analogue throttle input                                 |
