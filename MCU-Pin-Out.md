@@ -21,11 +21,11 @@
       ADC2_INP5 |07|08|                                         |11|12|
                 |09|10|                                         |13|14|
                 |11|12| GND                                     |15|16|
- READY_TO_DRIVE |13|14|                                     GND |17|18|
-          FAULT |15|16|                                         |19|20|
+         RTD_IN |13|14|                                     GND |17|18|
+        RTD_OUT |15|16|                                         |19|20|
          BUZZER |17|18|                                         |21|22| GND
-                |19|20|                                         |23|24|
-                |21|22|                                         |25|26|
+       FAULT_IN |19|20|                                         |23|24|
+      FAULT_OUT |21|22|                                         |25|26|
             GND |23|24|                                     GND |27|28|
          CAN_RX |25|26|                                         |29|30|
          CAN_TX |27|28|                                         |31|32| 
@@ -33,21 +33,21 @@
                   CN9                                            CN10
 ```
 
-Changes likely to happen soon:
-- `FAULT_IN` and `FAULT_OUT` as two signals instead of just the `FAULT` output (this will probably move the `BUZZER` output down one).
 
 
 ## Description of Pin Functions
 
-| Signal Name       | Direction | Function                                                       |
-|-------------------|-----------|----------------------------------------------------------------|
-| `READY_TO_DRIVE`  | Input     | On rising edge VCU enters ready-to-drive state                 |
-| `FAULT`           | Output    | Driven low in critical fault condition                         |
-| `BUZZER`          | Output    | Driven high for 2 seconds before entering ready-to-drive state |
-| `ADC1_INP15`      | Input     | First analogue throttle input                                  |
-| `ADC2_INP5`       | Input     | Second analogue throttle input                                 |
-| `CAN_RX`          | Input     | CAN receive                                                    |
-| `CAN_TX`          | Output    | CAN transmit                                                   |
+| Signal Name       | Direction | Active | Function                                                       |
+|-------------------|-----------|--------|----------------------------------------------------------------|
+| `RTD_IN`          | Input     | High   | On rising edge VCU enters ready-to-drive state                 |
+| `RTD_OUT`         | Output    | Low    | Driven low in ready-to-drive state, high otherwise             |
+| `FAULT_IN`        | Input     | High   | On rising edge, VCU enters fault/shutdown state.               |
+| `FAULT_OUT`       | Output    | High   | Driven low in critical fault condition                         |
+| `BUZZER`          | Output    | High   | Driven high for ? seconds before entering ready-to-drive state |
+| `ADC1_INP15`      | Input     |        | First analogue throttle input                                  |
+| `ADC2_INP5`       | Input     |        | Second analogue throttle input                                 |
+| `CAN_RX`          | Input     |        | CAN receive                                                    |
+| `CAN_TX`          | Output    |        | CAN transmit                                                   |
 
 
 ## Built-In LEDs
