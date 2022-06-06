@@ -16,7 +16,7 @@
             VIN |15|16|                                    VDDA |01|02|
                                                            AGND |03|04|
      ADC1_INP15 |01|02|                                     GND |05|06|
-                |03|04|                                         |07|08|
+     ADC3_INP10 |03|04|                                         |07|08|
                 |05|06|                                         |09|10|
       ADC2_INP5 |07|08|                                         |11|12|
                 |09|10|                                         |13|14|
@@ -45,7 +45,7 @@
 | `BUZZER`          | `SPEAKER_ENABLE` | Output    | High   | Driven high for ? seconds before entering ready-to-drive state |
 | `ADC1_INP15`      | `APPS_A`         | Input     |        | First analogue throttle input                                  |
 | `ADC2_INP5`       | `APPS_B`         | Input     |        | Second analogue throttle input                                 |
-|                   | `BPS`            | Input     |        | Brake pressure sensor analogue input                           |
+| `ADC3_INP10`      | `BPS`            | Input     |        | Brake pressure sensor analogue input                           |
 | `DAC1_OUT1`       | ?                | Output    |        | DRS PWM IC control                                             |
 | `CAN_RX`          |                  | Input     |        | CAN receive                                                    |
 | `CAN_TX`          |                  | Output    |        | CAN transmit                                                   |
