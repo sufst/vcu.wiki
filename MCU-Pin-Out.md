@@ -4,8 +4,8 @@
                                                                   CN7
                                                                 |01|02|
                                                                 |03|04|
-                                                                |05|06| VREFP
-                  CN8                                           |07|08| GND
+                                                        CAN2_TX |05|06| VREFP
+                  CN8                                   CAN2_RX |07|08| GND
              NC |01|02|                                         |09|10|
           IOREF |03|04|                                         |11|12|
           RESET |05|06|                                         |13|14|
@@ -18,7 +18,7 @@
      ADC1_INP15 |01|02|                                     GND |05|06|
      ADC3_INP10 |03|04|                                         |07|08|
                 |05|06|                                         |09|10|
-      ADC2_INP5 |07|08|                                         |11|12|
+      ADC2_INP5 |07|08|                                 CAN3_RX |11|12|
                 |09|10|                                         |13|14|
                 |11|12| GND                                     |15|16|
          RTD_IN |13|14|                                     GND |17|18|
@@ -27,8 +27,8 @@
        FAULT_IN |19|20|                                         |23|24|
                 |21|22|                                         |25|26|
             GND |23|24|                                     GND |27|28|
-         CAN_RX |25|26|                                         |29|30|
-         CAN_TX |27|28|                                         |31|32| 
+        CAN1_RX |25|26| CAN3_TX                                 |29|30|
+        CAN1_TX |27|28|                                         |31|32| 
                 |29|30|                                         |33|34|
                   CN9                                            CN10
 ```
@@ -47,8 +47,8 @@
 | `ADC2_INP5`       | `APPS_B`         | Input     |        | Second analogue throttle input                                 |
 | `ADC3_INP10`      | `BPS`            | Input     |        | Brake pressure sensor analogue input                           |
 | `DAC1_OUT1`       | ?                | Output    |        | DRS PWM IC control                                             |
-| `CAN_RX`          |                  | Input     |        | CAN receive                                                    |
-| `CAN_TX`          |                  | Output    |        | CAN transmit                                                   |
+| `CAN1_RX`         |                  | Input     |        | CAN receive (inverter)                                         |
+| `CAN1_TX`         |                  | Output    |        | CAN transmit (inverter)                                        |
 
 
 ## Built-In LEDs
