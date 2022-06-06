@@ -37,16 +37,16 @@
 
 ## Description of Pin Functions
 
-| Signal Name       | Direction | Active | Function                                                       |
-|-------------------|-----------|--------|----------------------------------------------------------------|
-| `RTD_IN`          | Input     | High   | On rising edge VCU enters ready-to-drive state                 |
-| `RTD_OUT`         | Output    | Low    | Driven low in ready-to-drive state, high otherwise             |
-| `FAULT_IN`        | Input     | High   | On rising edge, VCU enters fault/shutdown state.               |
-| `BUZZER`          | Output    | High   | Driven high for ? seconds before entering ready-to-drive state |
-| `ADC1_INP15`      | Input     |        | First analogue throttle input                                  |
-| `ADC2_INP5`       | Input     |        | Second analogue throttle input                                 |
-| `CAN_RX`          | Input     |        | CAN receive                                                    |
-| `CAN_TX`          | Output    |        | CAN transmit                                                   |
+| Signal Name       | Signal Name | Direction | Active | Function                                                       |
+|-------------------|-------------|-----------|--------|----------------------------------------------------------------|
+| `RTD_IN`          |             | Input     | High   | On rising edge VCU enters ready-to-drive state                 |
+| `RTD_OUT`         |             | Output    | Low    | Driven low in ready-to-drive state, high otherwise             |
+| `FAULT_IN`        |             | Input     | High   | On rising edge, VCU enters fault/shutdown state.               |
+| `BUZZER`          |             | Output    | High   | Driven high for ? seconds before entering ready-to-drive state |
+| `ADC1_INP15`      |             | Input     |        | First analogue throttle input                                  |
+| `ADC2_INP5`       |             | Input     |        | Second analogue throttle input                                 |
+| `CAN_RX`          |             | Input     |        | CAN receive                                                    |
+| `CAN_TX`          |             | Output    |        | CAN transmit                                                   |
 
 
 ## Built-In LEDs
