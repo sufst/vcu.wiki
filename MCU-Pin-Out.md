@@ -37,16 +37,17 @@
 
 ## Description of Pin Functions
 
-| Signal Name       | Signal Name | Direction | Active | Function                                                       |
-|-------------------|-------------|-----------|--------|----------------------------------------------------------------|
-| `RTD_IN`          |             | Input     | High   | On rising edge VCU enters ready-to-drive state                 |
-| `RTD_OUT`         |             | Output    | Low    | Driven low in ready-to-drive state, high otherwise             |
-| `FAULT_IN`        |             | Input     | High   | On rising edge, VCU enters fault/shutdown state.               |
-| `BUZZER`          |             | Output    | High   | Driven high for ? seconds before entering ready-to-drive state |
-| `ADC1_INP15`      |             | Input     |        | First analogue throttle input                                  |
-| `ADC2_INP5`       |             | Input     |        | Second analogue throttle input                                 |
-| `CAN_RX`          |             | Input     |        | CAN receive                                                    |
-| `CAN_TX`          |             | Output    |        | CAN transmit                                                   |
+| Signal Name       | Schematic Name   | Direction | Active | Function                                                       |
+|-------------------|------------------|-----------|--------|----------------------------------------------------------------|
+| `RTD_IN`          | `RTD_IN`         | Input     | High   | On rising edge VCU enters ready-to-drive state                 |
+| `RTD_OUT`         | `!RTD_STATUS`    | Output    | Low    | Driven low in ready-to-drive state, high otherwise             |
+| `FAULT_IN`        | `SHUTDOWN_SENSE` | Input     | Low    | On falling edge, VCU enters fault/shutdown state.              |
+| `BUZZER`          | `SPEAKER_ENABLE` | Output    | High   | Driven high for ? seconds before entering ready-to-drive state |
+| `ADC1_INP15`      | `APPS_A`         | Input     |        | First analogue throttle input                                  |
+| `ADC2_INP5`       | `APPS_B`         | Input     |        | Second analogue throttle input                                 |
+|                   | `BPS`            | Input     |        | Brake pressure sensor analogue input                           |
+| `CAN_RX`          |                  | Input     |        | CAN receive                                                    |
+| `CAN_TX`          |                  | Output    |        | CAN transmit                                                   |
 
 
 ## Built-In LEDs
