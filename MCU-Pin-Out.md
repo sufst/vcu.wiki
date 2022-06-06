@@ -10,7 +10,7 @@
           IOREF |03|04|                                         |11|12|
           RESET |05|06|                                         |13|14|
            +3V3 |07|08|                                         |15|16|
-            +5V |09|10|                                         |17|18|
+            +5V |09|10|                               DAC1_OUT1 |17|18|
             GND |11|12|                                         |19|20|
             GND |13|14|
             VIN |15|16|                                    VDDA |01|02|
@@ -46,6 +46,7 @@
 | `ADC1_INP15`      | `APPS_A`         | Input     |        | First analogue throttle input                                  |
 | `ADC2_INP5`       | `APPS_B`         | Input     |        | Second analogue throttle input                                 |
 |                   | `BPS`            | Input     |        | Brake pressure sensor analogue input                           |
+| `DAC1_OUT1`       | ?                | Output    |        | DRS PWM IC control                                             |
 | `CAN_RX`          |                  | Input     |        | CAN receive                                                    |
 | `CAN_TX`          |                  | Output    |        | CAN transmit                                                   |
 
