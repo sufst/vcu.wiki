@@ -11,7 +11,7 @@
 - [CAN and Inverter](https://github.com/sufst/vcu/wiki/CAN-and-Inverter)
 - [Testbenches](https://github.com/sufst/vcu/wiki/Testbenches)
 
-***Hardware***
+**Hardware**
 ---
 - [MCU Pin-Out](https://github.com/sufst/vcu/wiki/MCU-Pin-Out)
 
