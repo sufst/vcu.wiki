@@ -1,8 +1,6 @@
 **VCU**
 ---
 - [Home](https://github.com/sufst/vcu/wiki)
-- [MCU Pin-Out](https://github.com/sufst/vcu/wiki/MCU-Pin-Out)
-- [Configuration Header](https://github.com/sufst/vcu/wiki/Configuration-Header)
 
 **Embedded Software**
 ---
@@ -13,8 +11,12 @@
 - [CAN and Inverter](https://github.com/sufst/vcu/wiki/CAN-and-Inverter)
 - [Testbenches](https://github.com/sufst/vcu/wiki/Testbenches)
 
-**Calibration**
+***Hardware***
+- [MCU Pin-Out](https://github.com/sufst/vcu/wiki/MCU-Pin-Out)
+
+**Configuration**
 ---
+- [Configuration Header](https://github.com/sufst/vcu/wiki/Configuration-Header)
 - [APPS Calibration Procedure](https://github.com/sufst/vcu/wiki/APPS-Calibration-Procedure)
 
 **Guides**
