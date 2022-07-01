@@ -13,6 +13,10 @@
 - [CAN and Inverter](https://github.com/sufst/vcu/wiki/CAN-and-Inverter)
 - [Testbenches](https://github.com/sufst/vcu/wiki/Testbenches)
 
+**Calibration**
+---
+- [APPS Calibration Procedure](https://github.com/sufst/vcu/wiki/APPS-Calibration-Procedure)
+
 **Guides**
 ---
 - [STM32 Toolchain Setup](https://github.com/sufst/vcu/wiki/STM32-Toolchain)
