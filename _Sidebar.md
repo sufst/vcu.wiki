@@ -12,6 +12,7 @@
 - [Testbenches](https://github.com/sufst/vcu/wiki/Testbenches)
 
 ***Hardware***
+---
 - [MCU Pin-Out](https://github.com/sufst/vcu/wiki/MCU-Pin-Out)
 
 **Configuration**
