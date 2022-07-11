@@ -14,6 +14,7 @@
 **Hardware**
 ---
 - [MCU Pin-Out](https://github.com/sufst/vcu/wiki/MCU-Pin-Out)
+- [DRS Servo Timer Configuration](https://github.com/sufst/vcu/wiki/DRS-Servo-Timer-Configuration)
 
 **Configuration**
 ---
