@@ -1,1 +1,1 @@
-Welcome to the VCU wiki! Take a look at the sidebar for links to the wiki pages.
+This Wiki is depreciated and is in the process of being migrated to the SUFST docs site.
